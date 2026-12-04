@@ -8,6 +8,9 @@ publisher_url: "https://assetstore.unity.com/publishers/106533"
 # Update with your contact email
 contact_email: "business.sjjs@gmail.com"
 
+plugins:
+  - jekyll-sitemap
+
 collections:
   assets:
     output: true

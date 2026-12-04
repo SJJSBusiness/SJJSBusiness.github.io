@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Background -->
+  <rect fill="#090912" width="1200" height="630"/>
+
+  <!-- Radial glow -->
+  <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+    <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#090912" stop-opacity="0"/>
+  </radialGradient>
+  <rect fill="url(#glow)" width="1200" height="630"/>
+
+  <!-- Outer border -->
+  <rect fill="none" stroke="#242442" stroke-width="1.5" x="40" y="40" width="1120" height="550" rx="12"/>
+
+  <!-- Cyan accent bar top-left -->
+  <rect fill="#00d4ff" x="40" y="40" width="180" height="3" rx="2"/>
+
+  <!-- Dot grid decoration (top-right) -->
+  <g fill="#1a1a2e">
+    <circle cx="1060" cy="80" r="3"/><circle cx="1080" cy="80" r="3"/><circle cx="1100" cy="80" r="3"/><circle cx="1120" cy="80" r="3"/>
+    <circle cx="1060" cy="100" r="3"/><circle cx="1080" cy="100" r="3"/><circle cx="1100" cy="100" r="3"/><circle cx="1120" cy="100" r="3"/>
+    <circle cx="1060" cy="120" r="3"/><circle cx="1080" cy="120" r="3"/><circle cx="1100" cy="120" r="3"/><circle cx="1120" cy="120" r="3"/>
+    <circle cx="1060" cy="140" r="3"/><circle cx="1080" cy="140" r="3"/><circle cx="1100" cy="140" r="3"/><circle cx="1120" cy="140" r="3"/>
+  </g>
+
+  <!-- Same dot grid decoration (bottom-left) -->
+  <g fill="#1a1a2e">
+    <circle cx="80" cy="490" r="3"/><circle cx="100" cy="490" r="3"/><circle cx="120" cy="490" r="3"/><circle cx="140" cy="490" r="3"/>
+    <circle cx="80" cy="510" r="3"/><circle cx="100" cy="510" r="3"/><circle cx="120" cy="510" r="3"/><circle cx="140" cy="510" r="3"/>
+    <circle cx="80" cy="530" r="3"/><circle cx="100" cy="530" r="3"/><circle cx="120" cy="530" r="3"/><circle cx="140" cy="530" r="3"/>
+    <circle cx="80" cy="550" r="3"/><circle cx="100" cy="550" r="3"/><circle cx="120" cy="550" r="3"/><circle cx="140" cy="550" r="3"/>
+  </g>
+
+  <!-- Main title -->
+  <text
+    font-family="'Courier New', Courier, monospace"
+    font-size="80"
+    font-weight="bold"
+    letter-spacing="6"
+    fill="#e2e8f0"
+    x="600"
+    y="295"
+    text-anchor="middle"
+  >PIXEL PULSE</text>
+
+  <!-- Cyan underline -->
+  <rect fill="#00d4ff" x="380" y="314" width="440" height="2" rx="1"/>
+
+  <!-- Tagline -->
+  <text
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="26"
+    fill="#64748b"
+    x="600"
+    y="370"
+    text-anchor="middle"
+    letter-spacing="2"
+  >INDIE GAMES &amp; UNITY ASSETS</text>
+
+  <!-- Two tags -->
+  <rect fill="#111120" stroke="#242442" stroke-width="1" x="390" y="415" width="150" height="38" rx="6"/>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#00d4ff" x="465" y="439" text-anchor="middle" letter-spacing="1">3D PACKAGES</text>
+
+  <rect fill="#111120" stroke="#242442" stroke-width="1" x="560" y="415" width="130" height="38" rx="6"/>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#00d4ff" x="625" y="439" text-anchor="middle" letter-spacing="1">SHADERS</text>
+
+  <rect fill="#111120" stroke="#242442" stroke-width="1" x="710" y="415" width="100" height="38" rx="6"/>
+  <text font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#00d4ff" x="760" y="439" text-anchor="middle" letter-spacing="1">GAMES</text>
+
+  <!-- URL -->
+  <text
+    font-family="'Courier New', Courier, monospace"
+    font-size="18"
+    fill="#2a4a5a"
+    x="600"
+    y="560"
+    text-anchor="middle"
+    letter-spacing="1"
+  >SJJSBusiness.github.io</text>
+</svg>
