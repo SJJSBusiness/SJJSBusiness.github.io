@@ -7,7 +7,7 @@
   price: 59.99
   tags: ["Shaders", "Tools", "VFX"]
   store_url: "https://assetstore.unity.com/packages/package/335468"
-  image: "/assets/images/packs/keep-characters-always-visible.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/ebfb071b-2c9a-4bc4-ac47-89bab1cd9c1d.jpg"
   featured: true
 
 - name: "UVMod - UV Move & 3D Model Recolor Tool"
@@ -52,7 +52,7 @@
   price: 15.00
   tags: ["3D Props", "Low Poly", "Scripts", "Tools"]
   store_url: "https://assetstore.unity.com/packages/package/312647"
-  image: "/assets/images/packs/clocks-timers-event-manager.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/fad09313-7aa3-4f31-9183-410d551fb5c0.jpg"
   featured: false
 
 - name: "ABC Blocks - Color Customization Shader"
@@ -88,7 +88,7 @@
   price: 5.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/312802"
-  image: "/assets/images/packs/office-low-poly.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/60b3004c-983b-4b0c-a121-f3ae2f0e271d.jpg"
   featured: false
 
 - name: "Bathroom Props"
@@ -124,5 +124,5 @@
   price: 0
   tags: ["Shaders", "Tools", "Free"]
   store_url: "https://assetstore.unity.com/packages/package/357594"
-  image: "/assets/images/packs/keep-characters-always-visible-sample.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/ed67c238-ffe4-4f77-a117-3bf6a99d0cd9.jpg"
   featured: false
