@@ -1,0 +1,80 @@
+---
+layout: default
+title: ""
+description: "Quality pixel art asset packs for Unity developers — characters, environments, UI, and more."
+---
+
+<section class="hero">
+  <div class="container">
+    <p class="hero-eyebrow">Unity Asset Store Publisher</p>
+    <h1 class="hero-title">Pixel Art Assets<br>for Your Game</h1>
+    <p class="hero-subtitle">
+      Hand-crafted pixel art packs for Unity — characters, tilesets, UI, and more.
+      Ready to drop into your project.
+    </p>
+    <div class="hero-actions">
+      <a href="/catalog/" class="btn btn-primary">Browse All Assets</a>
+      <a href="{{ site.publisher_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View on Unity Store ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured Packs</h2>
+      <a href="/catalog/" class="section-link">View all →</a>
+    </div>
+    <div class="asset-grid">
+      {% assign featured = site.data.assets | where: "featured", true %}
+      {% for asset in featured %}
+      <article class="asset-card">
+        <div class="asset-card-image">
+          <img
+            src="{{ asset.image | relative_url }}"
+            alt="{{ asset.name }}"
+            loading="lazy"
+            onerror="this.style.display='none'"
+          >
+        </div>
+        <div class="asset-card-body">
+          <div class="asset-card-tags">
+            {% for tag in asset.tags %}
+            <span class="tag">{{ tag }}</span>
+            {% endfor %}
+          </div>
+          <h3 class="asset-card-name">{{ asset.name }}</h3>
+          <p class="asset-card-desc">{{ asset.description }}</p>
+          <div class="asset-card-footer">
+            <span class="asset-price{% if asset.price == 0 %} free{% endif %}">
+              {% if asset.price == 0 %}Free{% else %}${{ asset.price }}{% endif %}
+            </span>
+            <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+              View on Store ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">About Pixel Pulse</h2>
+    </div>
+    <p style="color: var(--text-muted, #64748b); max-width: 640px; line-height: 1.8; font-size: 0.95rem;">
+      We create high-quality pixel art asset packs designed for Unity developers.
+      Every pack is carefully crafted to be easy to integrate, well-organised, and
+      production-ready — so you can spend more time building your game and less time
+      sourcing art.
+    </p>
+    <div style="margin-top: 1.5rem;">
+      <a href="{{ site.publisher_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+        See all packs on Unity Asset Store ↗
+      </a>
+    </div>
+  </div>
+</section>

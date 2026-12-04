@@ -1,0 +1,57 @@
+# Asset pack catalog
+# Update store_url with real Unity Asset Store links
+# Add real screenshots to assets/images/packs/ and update the image field
+
+- name: "Pixel Fantasy RPG Pack"
+  slug: "pixel-fantasy-rpg"
+  description: "Complete RPG asset pack with heroes, monsters, tileset, and UI elements in a classic 16×16 pixel style."
+  price: 19.99
+  tags: ["RPG", "Characters", "Tiles", "UI"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: true
+
+- name: "Pixel Space Shooter Kit"
+  slug: "pixel-space-shooter"
+  description: "Ships, enemies, projectiles, and scrolling starfield backgrounds. Everything you need for a classic space shooter."
+  price: 14.99
+  tags: ["Shooter", "Characters", "Backgrounds", "FX"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: true
+
+- name: "Pixel Dungeon Tiles Vol. 1"
+  slug: "pixel-dungeon-tiles"
+  description: "Modular dungeon tileset with walls, floors, doors, traps, and decorative props. Auto-tile compatible."
+  price: 9.99
+  tags: ["Tiles", "Dungeon", "Environment"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: true
+
+- name: "Pixel Platformer Bundle"
+  slug: "pixel-platformer-bundle"
+  description: "Forest, cave, and sky worlds with animated characters and environmental hazards. 32×32 resolution."
+  price: 24.99
+  tags: ["Platformer", "Characters", "Tiles", "Backgrounds"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: false
+
+- name: "Pixel UI & Icons Pack"
+  slug: "pixel-ui-icons"
+  description: "Over 200 pixel art icons, buttons, panels, and HUD elements ready for any game genre."
+  price: 7.99
+  tags: ["UI", "Icons", "HUD"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: false
+
+- name: "Pixel Animated Characters Pack"
+  slug: "pixel-animated-characters"
+  description: "12 fully animated characters with idle, walk, run, attack, and death animations. Spritesheets included."
+  price: 17.99
+  tags: ["Characters", "Animation", "Sprites"]
+  store_url: "https://assetstore.unity.com/publishers/106533"
+  image: "/assets/images/placeholder.svg"
+  featured: false

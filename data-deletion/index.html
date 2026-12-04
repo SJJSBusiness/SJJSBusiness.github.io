@@ -1,0 +1,151 @@
+---
+layout: default
+title: "Data Deletion Request"
+description: "Request deletion of your personal data from Pixel Pulse games and apps."
+---
+
+<div class="page-hero">
+  <div class="container">
+    <h1 class="page-title">Data Deletion Request</h1>
+    <p class="page-subtitle">
+      You have the right to request deletion of your personal data from our games and apps.
+      Complete the form below and we will process your request within 30 days.
+    </p>
+  </div>
+</div>
+
+<div class="container">
+  <div class="content-layout">
+
+    <div class="form-section">
+      <div class="info-box">
+        <p>
+          <strong>What data do we hold?</strong> Depending on the game, we may store your
+          device identifier, in-game progress, high scores, and anonymous analytics events.
+          We do <strong>not</strong> store payment information — all purchases are handled
+          by the Unity Asset Store or your platform's app store.
+        </p>
+        <p>
+          Once a deletion request is confirmed, your data is permanently removed within
+          <strong>30 days</strong>. This action cannot be undone — progress and
+          achievements cannot be restored after deletion.
+        </p>
+      </div>
+
+      <!--
+        SETUP: Replace YOUR_FORMSPREE_ID with your form endpoint from formspree.io
+        1. Go to https://formspree.io and create a free account
+        2. Create a new form and copy the form ID (looks like "xpzgabcd")
+        3. Replace YOUR_FORMSPREE_ID below
+        The form will email submissions to your registered Formspree address.
+      -->
+      <form
+        id="deletion-form"
+        action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+        method="POST"
+      >
+        <input type="hidden" name="_subject" value="Data Deletion Request — Pixel Pulse">
+
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-control"
+            placeholder="Your name"
+            required
+            autocomplete="name"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-control"
+            placeholder="you@example.com"
+            required
+            autocomplete="email"
+          >
+          <p class="help">Use the email associated with your account, or the email address you used to contact support.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="game">Game / App</label>
+          <select id="game" name="game" class="form-control" required>
+            <option value="" disabled selected>Select a game…</option>
+            <!-- Add your game titles here -->
+            <option value="game-1">Game Title 1</option>
+            <option value="game-2">Game Title 2</option>
+            <option value="other">Other / Not listed</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="player-id">Player / Account ID <span style="color:#64748b;font-weight:400">(optional)</span></label>
+          <input
+            type="text"
+            id="player-id"
+            name="player_id"
+            class="form-control"
+            placeholder="Found in the game's Settings screen"
+          >
+          <p class="help">Providing your in-game ID speeds up processing, but is not required.</p>
+        </div>
+
+        <div class="form-group">
+          <label for="platform">Platform</label>
+          <select id="platform" name="platform" class="form-control" required>
+            <option value="" disabled selected>Select platform…</option>
+            <option value="ios">iOS (App Store)</option>
+            <option value="android">Android (Google Play)</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Additional Notes <span style="color:#64748b;font-weight:400">(optional)</span></label>
+          <textarea
+            id="notes"
+            name="notes"
+            class="form-control"
+            placeholder="Any extra context, e.g. username, rough account creation date…"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-submit">Submit Request</button>
+      </form>
+
+      <div id="form-success" class="form-success">
+        <strong>Request received.</strong> We'll confirm by email and complete the deletion within 30 days.
+        If you don't hear back within 5 business days, please email
+        <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.
+      </div>
+    </div>
+
+    <aside>
+      <div class="sidebar-card">
+        <h3>What happens next</h3>
+        <ul>
+          <li>We confirm receipt by email within 2 business days.</li>
+          <li>Your data is deleted within 30 days of confirmation.</li>
+          <li>You receive a final confirmation once deletion is complete.</li>
+          <li>Backups are purged on the next scheduled backup cycle.</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-card" style="margin-top: 1rem;">
+        <h3>Prefer email?</h3>
+        <p style="font-size: 0.84rem; color: #64748b; line-height: 1.6;">
+          You can also send your request directly to<br>
+          <a href="mailto:{{ site.contact_email }}" style="word-break: break-all;">{{ site.contact_email }}</a>
+          with the subject line <em>"Data Deletion Request"</em>.
+        </p>
+      </div>
+    </aside>
+
+  </div>
+</div>

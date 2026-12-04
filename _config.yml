@@ -1,0 +1,28 @@
+title: Pixel Pulse
+tagline: Pixel Art Assets for Unity
+description: Quality pixel art asset packs for Unity developers — characters, environments, UI, and more.
+baseurl: ""
+url: "https://SJJSBusiness.github.io"
+publisher_url: "https://assetstore.unity.com/publishers/106533"
+
+# Update with your contact email
+contact_email: "business.sjjs@gmail.com"
+
+collections:
+  assets:
+    output: true
+    permalink: /assets/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .sass-cache/
+  - vendor/
