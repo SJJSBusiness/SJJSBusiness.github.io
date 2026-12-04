@@ -34,35 +34,39 @@ if (filterBtns.length && cards.length) {
   });
 }
 
-// Data deletion form — Formspree AJAX submit
+// Data deletion form — mailto: builder
 const form = document.getElementById('deletion-form');
 const successMsg = document.getElementById('form-success');
 if (form) {
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const submitBtn = form.querySelector('[type="submit"]');
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Sending…';
+    const to = form.dataset.email;
+    const subject = 'Data Deletion Request — Pixel Pulse';
 
-    try {
-      const res = await fetch(form.action, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' }
-      });
-      if (res.ok) {
-        form.reset();
-        form.style.display = 'none';
-        if (successMsg) successMsg.classList.add('visible');
-      } else {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'Submit Request';
-        alert('Something went wrong. Please try again or email us directly.');
-      }
-    } catch {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit Request';
-      alert('Network error. Please try again.');
-    }
+    const name     = form.querySelector('#name').value.trim();
+    const email    = form.querySelector('#email').value.trim();
+    const game     = form.querySelector('#game').options[form.querySelector('#game').selectedIndex].text;
+    const playerId = form.querySelector('#player-id').value.trim();
+    const platform = form.querySelector('#platform').options[form.querySelector('#platform').selectedIndex].text;
+    const notes    = form.querySelector('#notes').value.trim();
+
+    const lines = [
+      'Hello,',
+      '',
+      'I would like to request deletion of my personal data.',
+      '',
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Game / App: ${game}`,
+      `Platform: ${platform}`,
+      playerId ? `Player / Account ID: ${playerId}` : '',
+      notes    ? `\nAdditional notes:\n${notes}` : '',
+    ].filter(l => l !== undefined);
+
+    const body = lines.join('\n');
+    window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    form.style.display = 'none';
+    if (successMsg) successMsg.classList.add('visible');
   });
 }

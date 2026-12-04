@@ -32,19 +32,7 @@ description: "Request deletion of your personal data from Pixel Pulse games and 
         </p>
       </div>
 
-      <!--
-        SETUP: Replace YOUR_FORMSPREE_ID with your form endpoint from formspree.io
-        1. Go to https://formspree.io and create a free account
-        2. Create a new form and copy the form ID (looks like "xpzgabcd")
-        3. Replace YOUR_FORMSPREE_ID below
-        The form will email submissions to your registered Formspree address.
-      -->
-      <form
-        id="deletion-form"
-        action="https://formspree.io/f/YOUR_FORMSPREE_ID"
-        method="POST"
-      >
-        <input type="hidden" name="_subject" value="Data Deletion Request — Pixel Pulse">
+      <form id="deletion-form" data-email="{{ site.contact_email }}">
 
         <div class="form-group">
           <label for="name">Full Name</label>
@@ -120,9 +108,10 @@ description: "Request deletion of your personal data from Pixel Pulse games and 
       </form>
 
       <div id="form-success" class="form-success">
-        <strong>Request received.</strong> We'll confirm by email and complete the deletion within 30 days.
-        If you don't hear back within 5 business days, please email
-        <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.
+        <strong>Your email client should have opened</strong> with a pre-filled message — just hit Send.
+        If it didn't open, email us directly at
+        <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+        with the subject <em>"Data Deletion Request"</em>.
       </div>
     </div>
 
