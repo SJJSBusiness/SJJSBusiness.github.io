@@ -1,57 +1,128 @@
-# Asset pack catalog
-# Update store_url with real Unity Asset Store links
-# Add real screenshots to assets/images/packs/ and update the image field
+# Unity Asset Store packages
+# Update the image field for each pack once screenshots are added to assets/images/packs/
 
-- name: "Pixel Fantasy RPG Pack"
-  slug: "pixel-fantasy-rpg"
-  description: "Complete RPG asset pack with heroes, monsters, tileset, and UI elements in a classic 16×16 pixel style."
-  price: 19.99
-  tags: ["RPG", "Characters", "Tiles", "UI"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
+- name: "Keep Characters Always Visible"
+  slug: "keep-characters-always-visible"
+  description: "Shader-based camera occlusion system that cuts through walls and objects to keep characters visible at all times. Works in 2D & 3D across all render pipelines."
+  price: 59.99
+  tags: ["Shaders", "Tools", "VFX"]
+  store_url: "https://assetstore.unity.com/packages/package/335468"
+  image: "/assets/images/packs/keep-characters-always-visible.jpg"
   featured: true
 
-- name: "Pixel Space Shooter Kit"
-  slug: "pixel-space-shooter"
-  description: "Ships, enemies, projectiles, and scrolling starfield backgrounds. Everything you need for a classic space shooter."
-  price: 14.99
-  tags: ["Shooter", "Characters", "Backgrounds", "FX"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
+- name: "UVMod - UV Move & 3D Model Recolor Tool"
+  slug: "uvmod"
+  description: "Editor utility for modifying UV mappings and recoloring 3D models in real time. Includes palette swap, vertex color support, and mesh editing capabilities."
+  price: 49.99
+  tags: ["Tools", "Shaders"]
+  store_url: "https://assetstore.unity.com/packages/package/344366"
+  image: "/assets/images/packs/uvmod.jpg"
   featured: true
 
-- name: "Pixel Dungeon Tiles Vol. 1"
-  slug: "pixel-dungeon-tiles"
-  description: "Modular dungeon tileset with walls, floors, doors, traps, and decorative props. Auto-tile compatible."
-  price: 9.99
-  tags: ["Tiles", "Dungeon", "Environment"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
-  featured: true
-
-- name: "Pixel Platformer Bundle"
-  slug: "pixel-platformer-bundle"
-  description: "Forest, cave, and sky worlds with animated characters and environmental hazards. 32×32 resolution."
+- name: "Stylized Bedroom Environment"
+  slug: "stylized-bedroom-environment"
+  description: "Complete stylized interior pack with bedroom furniture, toys, and modular walls — perfect for kid-friendly and cozy game environments."
   price: 24.99
-  tags: ["Platformer", "Characters", "Tiles", "Backgrounds"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/322277"
+  image: "/assets/images/packs/stylized-bedroom-environment.jpg"
+  featured: true
+
+- name: "Stylized Low Poly House Props"
+  slug: "stylized-low-poly-house-props"
+  description: "Game-ready collection of stylized low-poly interior props and furniture items. Optimized for performance and compatible with all render pipelines."
+  price: 22.99
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/308306"
+  image: "/assets/images/packs/stylized-low-poly-house-props.jpg"
   featured: false
 
-- name: "Pixel UI & Icons Pack"
-  slug: "pixel-ui-icons"
-  description: "Over 200 pixel art icons, buttons, panels, and HUD elements ready for any game genre."
-  price: 7.99
-  tags: ["UI", "Icons", "HUD"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
+- name: "Stylized Fire and Props"
+  slug: "stylized-fire-and-props"
+  description: "Stylized fire VFX and medieval prop shaders compatible with Built-in, URP, and HDRP. Create game-ready flame visuals with minimal setup."
+  price: 19.99
+  tags: ["VFX", "Shaders", "3D Props"]
+  store_url: "https://assetstore.unity.com/packages/package/325579"
+  image: "/assets/images/packs/stylized-fire-and-props.jpg"
   featured: false
 
-- name: "Pixel Animated Characters Pack"
-  slug: "pixel-animated-characters"
-  description: "12 fully animated characters with idle, walk, run, attack, and death animations. Spritesheets included."
-  price: 17.99
-  tags: ["Characters", "Animation", "Sprites"]
-  store_url: "https://assetstore.unity.com/publishers/106533"
-  image: "/assets/images/placeholder.svg"
+- name: "Clocks & Timers - Event Manager"
+  slug: "clocks-timers-event-manager"
+  description: "Low-poly 3D clock and timer models bundled with a Unity Event-driven time manager script. Ready to drop into any scene."
+  price: 15.00
+  tags: ["3D Props", "Low Poly", "Scripts", "Tools"]
+  store_url: "https://assetstore.unity.com/packages/package/312647"
+  image: "/assets/images/packs/clocks-timers-event-manager.jpg"
+  featured: false
+
+- name: "ABC Blocks - Color Customization Shader"
+  slug: "abc-blocks-color-shader"
+  description: "Customizable low-poly ABC block models with a dual-color shader system. Compatible with Built-in, URP, and HDRP — great for puzzle and kids' games."
+  price: 9.99
+  tags: ["3D Props", "Shaders"]
+  store_url: "https://assetstore.unity.com/packages/package/322021"
+  image: "/assets/images/packs/abc-blocks-color-shader.jpg"
+  featured: false
+
+- name: "Kitchen & Food Props"
+  slug: "kitchen-food-props"
+  description: "Stylized low-poly kitchen and food 3D assets for interior game environments. Mobile-optimized and compatible with all major render pipelines."
+  price: 8.99
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/312804"
+  image: "/assets/images/packs/kitchen-food-props.jpg"
+  featured: false
+
+- name: "Pet Furniture & Toys Props"
+  slug: "pet-furniture-toys"
+  description: "Stylized low-poly pet furniture and toy props for cozy interior environments. Includes cat trees, pet beds, bowls, and more."
+  price: 5.99
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/312709"
+  image: "/assets/images/packs/pet-furniture-toys.jpg"
+  featured: false
+
+- name: "Office - Low Poly House Items"
+  slug: "office-low-poly"
+  description: "Low-poly 3D office props including desks, accessories, and cardboard boxes. Clean and versatile for interior scenes."
+  price: 5.99
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/312802"
+  image: "/assets/images/packs/office-low-poly.jpg"
+  featured: false
+
+- name: "Bathroom Props"
+  slug: "bathroom-props"
+  description: "Stylized low-poly bathroom interior props for Unity. Covers all major render pipelines and suits cozy, stylized game environments."
+  price: 5.99
+  tags: ["3D Props", "Low Poly", "Interior"]
+  store_url: "https://assetstore.unity.com/packages/package/312791"
+  image: "/assets/images/packs/bathroom-props.jpg"
+  featured: false
+
+- name: "Stylized Easter Eggs - Dual-Color Shader"
+  slug: "stylized-easter-eggs"
+  description: "Customizable low-poly Easter egg models with a dual-color shader using Shader Graph. Perfect as collectibles or seasonal props."
+  price: 5.00
+  tags: ["3D Props", "Shaders"]
+  store_url: "https://assetstore.unity.com/packages/package/317061"
+  image: "/assets/images/packs/stylized-easter-eggs.jpg"
+  featured: false
+
+- name: "Functional Washing Machines"
+  slug: "functional-washing-machines"
+  description: "Free stylized low-poly washing machine props with interactive scripts for interior and bathroom environments."
+  price: 0
+  tags: ["3D Props", "Low Poly", "Interior", "Scripts", "Free"]
+  store_url: "https://assetstore.unity.com/packages/package/314619"
+  image: "/assets/images/packs/functional-washing-machines.jpg"
+  featured: false
+
+- name: "Keep Characters Always Visible - Sample"
+  slug: "keep-characters-always-visible-sample"
+  description: "Free sample version of the camera occlusion cut-out system. Great for prototyping see-through wall effects before upgrading to the full DOCS Pro version."
+  price: 0
+  tags: ["Shaders", "Tools", "Free"]
+  store_url: "https://assetstore.unity.com/packages/package/357594"
+  image: "/assets/images/packs/keep-characters-always-visible-sample.jpg"
   featured: false
