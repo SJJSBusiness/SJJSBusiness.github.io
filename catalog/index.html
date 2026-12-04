@@ -1,68 +1,14 @@
 ---
-layout: default
-title: "Asset Catalog"
-description: "Browse all Pixel Pulse asset packs for Unity — RPG, platformer, shooter, UI and more."
+layout: null
+permalink: /catalog/
 ---
-
-<div class="page-hero">
-  <div class="container">
-    <h1 class="page-title">Asset Catalog</h1>
-    <p class="page-subtitle">All packs available on the Unity Asset Store. Click any card to view details and purchase.</p>
-  </div>
-</div>
-
-<div class="container" style="padding-bottom: 4rem;">
-  {% assign all_tags = "" %}
-  {% for asset in site.data.assets %}
-    {% for tag in asset.tags %}
-      {% unless all_tags contains tag %}
-        {% assign all_tags = all_tags | append: tag | append: "," %}
-      {% endunless %}
-    {% endfor %}
-  {% endfor %}
-  {% assign tag_list = all_tags | split: "," | uniq | sort %}
-
-  <div class="filter-bar" role="group" aria-label="Filter by category">
-    <button class="filter-btn active" data-filter="all">All</button>
-    {% for tag in tag_list %}
-      {% unless tag == "" %}
-      <button class="filter-btn" data-filter="{{ tag }}">{{ tag }}</button>
-      {% endunless %}
-    {% endfor %}
-  </div>
-
-  <div class="asset-grid">
-    {% for asset in site.data.assets %}
-    {% assign tag_string = asset.tags | join: "," %}
-    <article class="asset-card" data-tags="{{ tag_string }}">
-      <div class="asset-card-image">
-        <img
-          src="{{ asset.image | relative_url }}"
-          alt="{{ asset.name }}"
-          loading="lazy"
-          onerror="this.style.display='none'"
-        >
-      </div>
-      <div class="asset-card-body">
-        <div class="asset-card-tags">
-          {% for tag in asset.tags %}
-          <span class="tag">{{ tag }}</span>
-          {% endfor %}
-        </div>
-        <h2 class="asset-card-name">{{ asset.name }}</h2>
-        <p class="asset-card-desc">{{ asset.description }}</p>
-        <div class="asset-card-footer">
-          <span class="asset-price{% if asset.price == 0 %} free{% endif %}">
-            {% if asset.price == 0 %}Free{% else %}${{ asset.price }}{% endif %}
-          </span>
-          <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
-            View on Store ↗
-          </a>
-        </div>
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-
-  <p class="no-results">No packs match that filter.</p>
-</div>
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="refresh" content="0; url=/packages/">
+  <link rel="canonical" href="/packages/">
+</head>
+<body>
+  <p>Redirecting to <a href="/packages/">/packages/</a>…</p>
+</body>
+</html>

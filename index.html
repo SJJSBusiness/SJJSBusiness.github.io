@@ -1,20 +1,20 @@
 ---
 layout: default
 title: ""
-description: "Quality pixel art asset packs for Unity developers — characters, environments, UI, and more."
+description: "Pixel Pulse — indie mobile games and optimized Unity asset packages including 3D packs, shaders & scripts."
 ---
 
 <section class="hero">
   <div class="container">
-    <p class="hero-eyebrow">Unity Asset Store Publisher</p>
-    <h1 class="hero-title">Pixel Art Assets<br>for Your Game</h1>
+    <p class="hero-eyebrow">Indie Studio</p>
+    <h1 class="hero-title">Games & Assets<br>by Pixel Pulse</h1>
     <p class="hero-subtitle">
-      Hand-crafted pixel art packs for Unity — characters, tilesets, UI, and more.
-      Ready to drop into your project.
+      We build mobile games and craft optimized Unity asset packages
+      to help developers ship faster.
     </p>
     <div class="hero-actions">
-      <a href="/catalog/" class="btn btn-primary">Browse All Assets</a>
-      <a href="{{ site.publisher_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View on Unity Store ↗</a>
+      <a href="/games/" class="btn btn-primary">Our Games</a>
+      <a href="/packages/" class="btn btn-outline">Unity Packages</a>
     </div>
   </div>
 </section>
@@ -22,12 +22,59 @@ description: "Quality pixel art asset packs for Unity developers — characters,
 <section class="section">
   <div class="container">
     <div class="section-header">
-      <h2 class="section-title">Featured Packs</h2>
-      <a href="/catalog/" class="section-link">View all →</a>
+      <h2 class="section-title">Our Games</h2>
+      <a href="/games/" class="section-link">View all →</a>
+    </div>
+    <div class="game-grid">
+      {% assign featured_games = site.data.games | where: "featured", true %}
+      {% for game in featured_games %}
+      <article class="game-card">
+        <div class="game-card-image">
+          <img
+            src="{{ game.image | relative_url }}"
+            alt="{{ game.name }}"
+            loading="lazy"
+            onerror="this.style.display='none'"
+          >
+        </div>
+        <div class="game-card-body">
+          <div class="platform-badges">
+            {% for platform in game.platforms %}
+            <span class="platform-badge {{ platform.type }}">{{ platform.name }}</span>
+            {% endfor %}
+          </div>
+          <h3 class="game-card-name">{{ game.name }}</h3>
+          <p class="game-card-desc">{{ game.description }}</p>
+          <div class="game-store-links">
+            {% for platform in game.platforms %}
+              {% if platform.type == 'android' %}
+              <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-google-play">
+                Get on Google Play ↗
+              </a>
+              {% endif %}
+              {% if platform.type == 'ios' %}
+              <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-app-store">
+                Download on App Store ↗
+              </a>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured Packages</h2>
+      <a href="/packages/" class="section-link">View all →</a>
     </div>
     <div class="asset-grid">
-      {% assign featured = site.data.assets | where: "featured", true %}
-      {% for asset in featured %}
+      {% assign featured_assets = site.data.assets | where: "featured", true %}
+      {% for asset in featured_assets %}
       <article class="asset-card">
         <div class="asset-card-image">
           <img
@@ -66,14 +113,14 @@ description: "Quality pixel art asset packs for Unity developers — characters,
       <h2 class="section-title">About Pixel Pulse</h2>
     </div>
     <p style="color: var(--text-muted, #64748b); max-width: 640px; line-height: 1.8; font-size: 0.95rem;">
-      We create high-quality pixel art asset packs designed for Unity developers.
-      Every pack is carefully crafted to be easy to integrate, well-organised, and
-      production-ready — so you can spend more time building your game and less time
-      sourcing art.
+      Pixel Pulse is an indie studio creating mobile games and Unity asset packages.
+      Our packages are built with performance in mind — optimized 3D packs, shaders,
+      and scripts ready to drop into your project.
     </p>
-    <div style="margin-top: 1.5rem;">
-      <a href="{{ site.publisher_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-        See all packs on Unity Asset Store ↗
+    <div style="margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+      <a href="/games/" class="btn btn-outline">Our Games</a>
+      <a href="{{ site.publisher_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
+        Unity Asset Store ↗
       </a>
     </div>
   </div>

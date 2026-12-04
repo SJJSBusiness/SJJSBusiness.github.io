@@ -1,0 +1,9 @@
+- name: "Marble Maze - Galactic Stars"
+  slug: "marble-maze-galactic-stars"
+  description: "Guide your marble through challenging galactic mazes. Tilt, roll, and navigate your way through increasingly complex levels set across the universe."
+  platforms:
+    - name: "Android"
+      type: "android"
+      url: "https://play.google.com/store/apps/details?id=com.PxP.BallMaze&hl=en"
+  image: "/assets/images/games/marble-maze.jpg"
+  featured: true

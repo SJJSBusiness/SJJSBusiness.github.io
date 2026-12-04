@@ -287,6 +287,95 @@ a:hover { text-decoration: underline; }
   &.free { color: $accent; }
 }
 
+// ── Game cards ───────────────────────────────────────────────────────────────
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.game-card {
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  &:hover {
+    transform: translateY(-3px);
+    border-color: rgba($accent, 0.35);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  }
+}
+.game-card-image {
+  aspect-ratio: 16/9;
+  background: $surface-alt;
+  overflow: hidden;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  &:hover img { transform: scale(1.03); }
+}
+.game-card-body {
+  padding: 1.25rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.game-card-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: $text;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+.game-card-desc {
+  font-size: 0.84rem;
+  color: $text-muted;
+  flex: 1;
+  margin-bottom: 1.25rem;
+  line-height: 1.6;
+}
+.platform-badges {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+.platform-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  &.android { background: rgba(61, 220, 132, 0.15); color: #3ddc84; }
+  &.ios { background: rgba(0, 122, 255, 0.15); color: #60a5fa; }
+}
+.game-store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.btn-google-play {
+  background: #3ddc84;
+  color: #000;
+  font-weight: 700;
+  &:hover { background: darken(#3ddc84, 10%); }
+}
+.btn-app-store {
+  background: #60a5fa;
+  color: #000;
+  font-weight: 700;
+  &:hover { background: darken(#60a5fa, 10%); }
+}
+
 // ── Filter bar (catalog) ─────────────────────────────────────────────────────
 .filter-bar {
   display: flex;
