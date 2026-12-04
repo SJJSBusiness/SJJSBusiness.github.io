@@ -29,18 +29,19 @@ description: "Mobile games by Pixel Pulse — available on Android and iOS."
           <span class="platform-badge {{ platform.type }}">{{ platform.name }}</span>
           {% endfor %}
         </div>
-        <h2 class="game-card-name">{{ game.name }}</h2>
+        <h2 class="game-card-name"><a href="/games/{{ game.slug }}/">{{ game.name }}</a></h2>
         <p class="game-card-desc">{{ game.description }}</p>
         <div class="game-store-links">
+          <a href="/games/{{ game.slug }}/" class="btn btn-outline btn-sm">Details</a>
           {% for platform in game.platforms %}
             {% if platform.type == 'android' %}
-            <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-google-play">
-              Get on Google Play ↗
+            <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-google-play btn-sm">
+              Google Play ↗
             </a>
             {% endif %}
             {% if platform.type == 'ios' %}
-            <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-app-store">
-              Download on App Store ↗
+            <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-app-store btn-sm">
+              App Store ↗
             </a>
             {% endif %}
           {% endfor %}

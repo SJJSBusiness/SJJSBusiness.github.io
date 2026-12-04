@@ -1,0 +1,58 @@
+---
+layout: default
+---
+
+<div class="container">
+  <div class="game-detail-layout">
+
+    <div class="game-detail-main">
+      <a href="/games/" class="breadcrumb">← All Games</a>
+
+      <div class="platform-badges" style="margin: 1.25rem 0 0.75rem;">
+        {% for platform in page.platforms %}
+        <span class="platform-badge {{ platform.type }}">{{ platform.name }}</span>
+        {% endfor %}
+      </div>
+
+      <h1 class="asset-detail-title">{{ page.title }}</h1>
+
+      <div class="asset-detail-content">{{ content }}</div>
+
+      {% if page.screenshots %}
+      <h2 class="asset-detail-section">Screenshots</h2>
+      <div class="screenshot-grid">
+        {% for shot in page.screenshots %}
+        <a href="{{ shot | relative_url }}" target="_blank" rel="noopener noreferrer" class="screenshot-thumb">
+          <img src="{{ shot | relative_url }}" alt="Screenshot" loading="lazy">
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <aside>
+      {% if page.banner %}
+      <div class="game-detail-banner">
+        <img src="{{ page.banner | relative_url }}" alt="{{ page.title }} banner">
+      </div>
+      {% endif %}
+
+      <div class="buy-card">
+        <div class="buy-price free">Free to Play</div>
+        {% for platform in page.platforms %}
+          {% if platform.type == 'android' %}
+          <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-google-play btn-block">
+            Get on Google Play ↗
+          </a>
+          {% endif %}
+          {% if platform.type == 'ios' %}
+          <a href="{{ platform.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-app-store btn-block" style="margin-top: 0.5rem;">
+            Download on App Store ↗
+          </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </aside>
+
+  </div>
+</div>
