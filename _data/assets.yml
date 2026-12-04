@@ -16,7 +16,7 @@
   price: 49.99
   tags: ["Tools", "Shaders"]
   store_url: "https://assetstore.unity.com/packages/package/344366"
-  image: "/assets/images/packs/uvmod.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/90b6a4b4-f33b-4a1c-b820-47810e0a3c3b.jpg"
   featured: true
 
 - name: "Stylized Bedroom Environment"
@@ -25,7 +25,7 @@
   price: 24.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/322277"
-  image: "/assets/images/packs/stylized-bedroom-environment.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/bb0ea206-2e5a-4637-84f7-f4bce5e642cf.jpg"
   featured: true
 
 - name: "Stylized Low Poly House Props"
@@ -34,7 +34,7 @@
   price: 22.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/308306"
-  image: "/assets/images/packs/stylized-low-poly-house-props.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/bc1a4313-9daa-4572-a14a-96933730896e.jpg"
   featured: false
 
 - name: "Stylized Fire and Props"
@@ -43,7 +43,7 @@
   price: 19.99
   tags: ["VFX", "Shaders", "3D Props"]
   store_url: "https://assetstore.unity.com/packages/package/325579"
-  image: "/assets/images/packs/stylized-fire-and-props.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/4a725f33-55a1-4491-bcac-07de088e3997.jpg"
   featured: false
 
 - name: "Clocks & Timers - Event Manager"
@@ -61,7 +61,7 @@
   price: 9.99
   tags: ["3D Props", "Shaders"]
   store_url: "https://assetstore.unity.com/packages/package/322021"
-  image: "/assets/images/packs/abc-blocks-color-shader.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/655a0cca-6527-4c2b-b0b9-3be274abe05d.jpg"
   featured: false
 
 - name: "Kitchen & Food Props"
@@ -70,7 +70,7 @@
   price: 8.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/312804"
-  image: "/assets/images/packs/kitchen-food-props.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/9855b617-1c5a-4a65-8519-e8f9ca1c5b42.jpg"
   featured: false
 
 - name: "Pet Furniture & Toys Props"
@@ -79,7 +79,7 @@
   price: 5.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/312709"
-  image: "/assets/images/packs/pet-furniture-toys.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/032f55ad-c833-4502-af89-6fd3894bbe79.jpg"
   featured: false
 
 - name: "Office - Low Poly House Items"
@@ -97,7 +97,7 @@
   price: 5.99
   tags: ["3D Props", "Low Poly", "Interior"]
   store_url: "https://assetstore.unity.com/packages/package/312791"
-  image: "/assets/images/packs/bathroom-props.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/29201f96-68b7-4fa0-8910-d65034303f6b.jpg"
   featured: false
 
 - name: "Stylized Easter Eggs - Dual-Color Shader"
@@ -106,7 +106,7 @@
   price: 5.00
   tags: ["3D Props", "Shaders"]
   store_url: "https://assetstore.unity.com/packages/package/317061"
-  image: "/assets/images/packs/stylized-easter-eggs.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/f99b272a-accd-41e8-808b-5383e7ebd4eb.jpg"
   featured: false
 
 - name: "Functional Washing Machines"
@@ -115,7 +115,7 @@
   price: 0
   tags: ["3D Props", "Low Poly", "Interior", "Scripts", "Free"]
   store_url: "https://assetstore.unity.com/packages/package/314619"
-  image: "/assets/images/packs/functional-washing-machines.jpg"
+  image: "https://assetstorev1-prd-cdn.unity3d.com/key-image/b438be87-59f8-4f65-b056-b8fd8712330c.jpg"
   featured: false
 
 - name: "Keep Characters Always Visible - Sample"
