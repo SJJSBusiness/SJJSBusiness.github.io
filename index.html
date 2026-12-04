@@ -90,15 +90,16 @@ description: "Pixel Pulse — indie mobile games and optimized Unity asset packa
             <span class="tag">{{ tag }}</span>
             {% endfor %}
           </div>
-          <h3 class="asset-card-name">{{ asset.name }}</h3>
+          <h3 class="asset-card-name"><a href="/packages/{{ asset.slug }}/">{{ asset.name }}</a></h3>
           <p class="asset-card-desc">{{ asset.description }}</p>
           <div class="asset-card-footer">
             <span class="asset-price{% if asset.price == 0 %} free{% endif %}">
               {% if asset.price == 0 %}Free{% else %}${{ asset.price }}{% endif %}
             </span>
-            <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
-              View on Store ↗
-            </a>
+            <div class="card-actions">
+              <a href="/packages/{{ asset.slug }}/" class="btn btn-outline btn-sm">Details</a>
+              <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Store ↗</a>
+            </div>
           </div>
         </div>
       </article>

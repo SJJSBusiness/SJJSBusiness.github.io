@@ -14,7 +14,7 @@ plugins:
 collections:
   assets:
     output: true
-    permalink: /assets/:name/
+    permalink: /packages/:name/
 
 defaults:
   - scope:

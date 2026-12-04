@@ -1,0 +1,60 @@
+---
+layout: default
+---
+
+{% if page.image %}
+<div class="asset-detail-hero">
+  <img src="{{ page.image }}" alt="{{ page.title }}" loading="eager">
+</div>
+{% endif %}
+
+<div class="container">
+  <div class="asset-detail-layout">
+
+    <div class="asset-detail-main">
+      <a href="/packages/" class="breadcrumb">← All Packages</a>
+
+      <div class="asset-card-tags" style="margin: 1.25rem 0 0.75rem;">
+        {% for tag in page.tags %}
+        <span class="tag">{{ tag }}</span>
+        {% endfor %}
+      </div>
+
+      <h1 class="asset-detail-title">{{ page.title }}</h1>
+
+      <div class="asset-detail-content">{{ content }}</div>
+
+      {% if page.features %}
+      <h2 class="asset-detail-section">Features</h2>
+      <ul class="feature-list">
+        {% for feature in page.features %}
+        <li>{{ feature }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+
+    <aside>
+      <div class="buy-card">
+        <div class="buy-price{% if page.price == 0 %} free{% endif %}">
+          {% if page.price == 0 %}Free{% else %}${{ page.price }}{% endif %}
+        </div>
+        <a href="{{ page.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+          {% if page.price == 0 %}Get Free on Unity Store ↗{% else %}Buy on Unity Store ↗{% endif %}
+        </a>
+      </div>
+
+      {% if page.pipelines %}
+      <div class="sidebar-card">
+        <h3>Render Pipelines</h3>
+        <ul>
+          {% for pipeline in page.pipelines %}
+          <li>{{ pipeline }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+    </aside>
+
+  </div>
+</div>

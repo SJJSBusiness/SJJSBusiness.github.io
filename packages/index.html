@@ -49,15 +49,16 @@ description: "Optimized Unity asset packages by Pixel Pulse — 3D packs, shader
           <span class="tag">{{ tag }}</span>
           {% endfor %}
         </div>
-        <h2 class="asset-card-name">{{ asset.name }}</h2>
+        <h2 class="asset-card-name"><a href="/packages/{{ asset.slug }}/">{{ asset.name }}</a></h2>
         <p class="asset-card-desc">{{ asset.description }}</p>
         <div class="asset-card-footer">
           <span class="asset-price{% if asset.price == 0 %} free{% endif %}">
             {% if asset.price == 0 %}Free{% else %}${{ asset.price }}{% endif %}
           </span>
-          <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
-            View on Store ↗
-          </a>
+          <div class="card-actions">
+            <a href="/packages/{{ asset.slug }}/" class="btn btn-outline btn-sm">Details</a>
+            <a href="{{ asset.store_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Store ↗</a>
+          </div>
         </div>
       </div>
     </article>
